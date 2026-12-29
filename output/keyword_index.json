@@ -1,0 +1,165 @@
+{
+  "source_pdf": "Unit-III COA-52-58.pdf",
+  "record_count": 7,
+  "embedding_model": "gemini-embedding-2",
+  "embedding_dimensions": 768,
+  "records": [
+    {
+      "record_id": "7fd65d76-3b06-e392-1fb7-b015b9cc5fec",
+      "page_no": 1,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "list_item: I/O Module\nlist_item: Programmed I/O\nlist_item: Interrupt Driven I/O\nlist_item: Direct Memory Access (DMA).\nsection_header: Input / Output Systems",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "I/O Module",
+        "Input / Output Systems",
+        "Programmed I/O",
+        "Interrupt Driven I/O",
+        "Direct Memory Access",
+        "DMA",
+        "input output hardware",
+        "I/O techniques"
+      ]
+    },
+    {
+      "record_id": "0d3f991c-524f-c277-2aff-497a80c57c8b",
+      "page_no": 2,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "section_header: I/O Module\ntext: An I/O module is a hardware component that acts as an interface between the processor (CPU), memory, and external devices.\nsection_header: Why Do We Need an I/O Module?\ntext: The CPU and I/O devices are very different in nature:\nlist_item: CPU is very fast\nlist_item: I/O devices are slow\nlist_item: Data formats may differ\nlist_item: Timing of operations is different\ntext: So, we need an I/O module to:\nlist_item: Manage communication\nlist_item: Control data transfer\nlist_item: Match speed differences\nlist_item: Convert data formats",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "I/O module",
+        "input output hardware component",
+        "CPU and memory interface",
+        "why do we need an I/O module",
+        "speed difference between CPU and I/O",
+        "data format conversion",
+        "control data transfer",
+        "manage communication",
+        "processor and external devices"
+      ]
+    },
+    {
+      "record_id": "38bc42df-9a90-b817-6259-8f71c759f323",
+      "page_no": 3,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "section_header: Functions of I/O Module\ntext: The I/O module performs several important functions.\nlist_item: Control and Timing\nlist_item: Communication with Processor\nlist_item: Communication with I/O Devices\nlist_item: Data Buffering\nlist_item: Error Detection",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "Functions of I/O Module",
+        "Input Output module functions",
+        "Control and Timing",
+        "Communication with Processor",
+        "Communication with I/O Devices",
+        "Data Buffering",
+        "Error Detection",
+        "I/O module features",
+        "what does an I/O module do"
+      ]
+    },
+    {
+      "record_id": "0ccded81-3ac7-f1af-223a-02d79c8b4a78",
+      "page_no": 4,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "section_header: Types of I/O Operations\ntext: There are mainly three ways in which data transfer happens:\nlist_item: Programmed I/O\nlist_item: Interrupt-Driven I/O\nlist_item: Direct Memory Access (DMA)",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "Types of I/O Operations",
+        "data transfer methods",
+        "Programmed I/O",
+        "Interrupt-Driven I/O",
+        "Direct Memory Access",
+        "DMA",
+        "how data transfer happens in computer systems",
+        "input output operations"
+      ]
+    },
+    {
+      "record_id": "37003616-179d-021e-bcc3-5c6c51a461bc",
+      "page_no": 5,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "section_header: Programmed I/O\nlist_item: ·The CPU (with registers)\nlist_item: ·The Main Memory (RAM/ROM)\nlist_item: ·Multiple I/O devices (IO-0, IO-1, IO-2…)\nlist_item: ·All connected through a System Bus\ntext: This system bus is the communication path through which data and control signals travel.",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "Programmed I/O",
+        "Central Processing Unit",
+        "CPU registers",
+        "Main Memory",
+        "RAM and ROM",
+        "Input/Output devices",
+        "I/O devices",
+        "System Bus",
+        "data and control signals",
+        "communication path"
+      ]
+    },
+    {
+      "record_id": "6a723572-5e78-0047-a020-76491becd0f6",
+      "page_no": 6,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "section_header: Interrupt-Driven I/O\nlist_item: ·The CPU (with registers)\nlist_item: ·The Main Memory (RAM/ROM)\nlist_item: ·The System Bus\nlist_item: ·Multiple I/O devices (IO-0 to IO-7)\nlist_item: ·And an important component: Intel 8259 (PIC)\ntext: This 8259 acts as an interrupt manager between I/O devices and the CPU.\ntext: In Interrupt-Driven I/O, the CPU does not continuously check the device. Instead: The I/O device sends a signal (interrupt) to the CPU when it is ready.\ntext: So the CPU can perform other tasks and respond only when needed.",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "Interrupt-Driven I/O",
+        "Intel 8259",
+        "PIC",
+        "Programmable Interrupt Controller",
+        "System Bus",
+        "Main Memory RAM ROM",
+        "CPU registers",
+        "I/O devices IO-0 to IO-7",
+        "interrupt manager",
+        "CPU interrupt signal",
+        "how interrupt driven io works"
+      ]
+    },
+    {
+      "record_id": "44b22f21-5117-9c25-09e2-ccba9367e35c",
+      "page_no": 7,
+      "heading": "Unsectioned content",
+      "full_heading": "Unsectioned content",
+      "content": "section_header: Direct Memory Access (DMA)\nlist_item: ·The CPU (with registers)\nlist_item: ·The Main Memory (RAM/ROM)\nlist_item: ·The System Bus\nlist_item: ·An I/O device\nlist_item: ·And an important component: Intel 8257 (DMAC)\ntext: (also referred to as 8237 in some systems)\ntext: This DMA controller is responsible for transferring data directly between I/O devices and memory without continuous CPU involvement.",
+      "image_descriptions": [],
+      "images": [],
+      "tables": [],
+      "keywords": [
+        "Unsectioned content",
+        "Direct Memory Access",
+        "DMA",
+        "Intel 8257",
+        "DMAC",
+        "Intel 8237",
+        "Direct Memory Access Controller",
+        "CPU registers",
+        "Main Memory RAM ROM",
+        "System Bus",
+        "I/O device",
+        "data transfer without CPU"
+      ]
+    }
+  ]
+}

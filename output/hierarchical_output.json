@@ -1,0 +1,188 @@
+{
+  "source_pdf": "WebTechnologyUnit1-Test.pdf",
+  "total_pages": 3,
+  "total_figures": 0,
+  "total_tables": 0,
+  "pages": {
+    "1": {
+      "page_no": 1,
+      "sections": [
+        {
+          "heading": "Unsectioned content",
+          "heading_level": 0,
+          "subheadings": [],
+          "paragraphs": [],
+          "images": [],
+          "tables": [],
+          "lists": [],
+          "other_content": [
+            {
+              "type": "text",
+              "content": "Q.1",
+              "page_no": 1,
+              "source_ref": "#/texts/0"
+            },
+            {
+              "type": "text",
+              "content": "Tim Berners-1ee",
+              "page_no": 1,
+              "source_ref": "#/texts/1"
+            },
+            {
+              "type": "text",
+              "content": "2Google Chrome",
+              "page_no": 1,
+              "source_ref": "#/texts/2"
+            },
+            {
+              "type": "text",
+              "content": "3. 443",
+              "page_no": 1,
+              "source_ref": "#/texts/3"
+            },
+            {
+              "type": "text",
+              "content": "4 Tranofer file between computers",
+              "page_no": 1,
+              "source_ref": "#/texts/4"
+            },
+            {
+              "type": "text",
+              "content": "5. Interactive websitee",
+              "page_no": 1,
+              "source_ref": "#/texts/5"
+            },
+            {
+              "type": "text",
+              "content": "6. Stores website tiko and sreopando to grequeets",
+              "page_no": 1,
+              "source_ref": "#/texts/6"
+            },
+            {
+              "type": "text",
+              "content": "GO",
+              "page_no": 1,
+              "source_ref": "#/texts/7"
+            },
+            {
+              "type": "text",
+              "content": "a",
+              "page_no": 1,
+              "source_ref": "#/texts/8"
+            },
+            {
+              "type": "text",
+              "content": "Web Technoloy is ued to create and accees websites. 4 helps woorc sharce information through the internet. At is woed to dewelop websiter and web applicaticno. It includee tools like HiML, CSs, TavaScript and welb breowse Exampk: Google, Youtube",
+              "page_no": 1,
+              "source_ref": "#/texts/9"
+            },
+            {
+              "type": "text",
+              "content": "The Internet is a world wide network ef computers. 4t b. sonnecto millions d caemputer arccund the world, helping us share information and communisate. We can wee the internet foar education, shopping, banking and Eentertainment.",
+              "page_no": 1,
+              "source_ref": "#/texts/10"
+            },
+            {
+              "type": "text",
+              "content": "Name: Rutuja Mahajan",
+              "page_no": 1,
+              "source_ref": "#/texts/11"
+            },
+            {
+              "type": "text",
+              "content": "Subject: Web Techinoloy Unit - I Test:",
+              "page_no": 1,
+              "source_ref": "#/texts/12"
+            }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "page_no": 2,
+      "sections": [
+        {
+          "heading": "Unsectioned content",
+          "heading_level": 0,
+          "subheadings": [],
+          "paragraphs": [],
+          "images": [],
+          "tables": [],
+          "lists": [],
+          "other_content": [
+            {
+              "type": "text",
+              "content": "Example: Uoing Google to search for informiatioen.",
+              "page_no": 2,
+              "source_ref": "#/texts/13"
+            },
+            {
+              "type": "text",
+              "content": "c WlwlW stando kor World Wide Weh. 4t is a collection of websiteo and web pages. It waeo links to connect differcent web pageo. Websiteo can be accesed woing the internet",
+              "page_no": 2,
+              "source_ref": "#/texts/14"
+            },
+            {
+              "type": "text",
+              "content": "Fxample:huww.google.com",
+              "page_no": 2,
+              "source_ref": "#/texts/15"
+            },
+            {
+              "type": "text",
+              "content": "d. A protocol is a set of suleo weed for. scemmunication. Web protocols prcotocolo help compitors exchange informao",
+              "page_no": 2,
+              "source_ref": "#/texts/16"
+            },
+            {
+              "type": "text",
+              "content": "They make sommunication between browsers and soruers",
+              "page_no": 2,
+              "source_ref": "#/texts/17"
+            },
+            {
+              "type": "text",
+              "content": "Q.3.",
+              "page_no": 2,
+              "source_ref": "#/texts/18"
+            },
+            {
+              "type": "text",
+              "content": "The Workd Wide Weh (Www) was inuented by a Tim Berners -Lee in 1989. The first woebpite wan weated in 1ggl. Earliers websites were simple and cantained anly text. Later, imageo, widoros and animation wore added. Today, websitke are interactine and mohik- friendly.",
+              "page_no": 2,
+              "source_ref": "#/texts/19"
+            },
+            {
+              "type": "text",
+              "content": "Web 1. 0 - Read only weboite Web 2.0 - Anteractive website Wweb 3.0 - Smarter and more intelligent web.",
+              "page_no": 2,
+              "source_ref": "#/texts/20"
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "page_no": 3,
+      "sections": [
+        {
+          "heading": "Unsectioned content",
+          "heading_level": 0,
+          "subheadings": [],
+          "paragraphs": [],
+          "images": [],
+          "tables": [],
+          "lists": [],
+          "other_content": [
+            {
+              "type": "text",
+              "content": "C.",
+              "page_no": 3,
+              "source_ref": "#/texts/21"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
